@@ -1,0 +1,8 @@
+numpy>=2.0.0
+scipy>=1.14.0
+scikit-learn>=1.6.0
+matplotlib>=3.9.0
+opencv-python>=4.10.0
+mediapipe>=1.0.0
+torch>=2.5.0
+msvc-runtime; sys_platform == "win32"

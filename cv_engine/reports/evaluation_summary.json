@@ -1,0 +1,82 @@
+{
+  "upper_body": [
+    {
+      "mode": "upper_body",
+      "arch": "bilstm_attn",
+      "num_params": 780554,
+      "clean_accuracy": 1.0,
+      "accuracy": 0.9016,
+      "macro_f1": 0.9078,
+      "weighted_f1": 0.9078,
+      "avg_latency_ms": 1.309,
+      "p95_latency_ms": 1.685,
+      "model_fps": 763.7,
+      "raw_false_trigger_rate": 0.19,
+      "filtered_false_trigger_rate": 0.0,
+      "confusion_matrix_png": "C:\\Users\\Admin\\Documents\\Thị Giác Máy Tính\\quyen_vuong_duong_pho\\cv_engine\\reports\\cm_upper_body_bilstm_attn.png",
+      "per_class_f1": {
+        "IDLE": 0.7033,
+        "MOVE_FORWARD": 0.9333,
+        "MOVE_BACK": 0.9412,
+        "JUMP": 0.9855,
+        "PUNCH": 0.8525,
+        "KICK": 0.875,
+        "SPECIAL_BEAM": 0.9231,
+        "BLOCK": 0.9855,
+        "DUCK": 0.9706
+      }
+    },
+    {
+      "mode": "upper_body",
+      "arch": "tcn",
+      "num_params": 615689,
+      "clean_accuracy": 1.0,
+      "accuracy": 0.9333,
+      "macro_f1": 0.9368,
+      "weighted_f1": 0.9368,
+      "avg_latency_ms": 3.21,
+      "p95_latency_ms": 4.097,
+      "model_fps": 311.5,
+      "raw_false_trigger_rate": 0.115,
+      "filtered_false_trigger_rate": 0.0,
+      "confusion_matrix_png": "C:\\Users\\Admin\\Documents\\Thị Giác Máy Tính\\quyen_vuong_duong_pho\\cv_engine\\reports\\cm_upper_body_tcn.png",
+      "per_class_f1": {
+        "IDLE": 0.8615,
+        "MOVE_FORWARD": 0.7955,
+        "MOVE_BACK": 0.9714,
+        "JUMP": 1.0,
+        "PUNCH": 0.9062,
+        "KICK": 0.9706,
+        "SPECIAL_BEAM": 0.9552,
+        "BLOCK": 0.9855,
+        "DUCK": 0.9855
+      }
+    },
+    {
+      "mode": "upper_body",
+      "arch": "transformer",
+      "num_params": 328074,
+      "clean_accuracy": 1.0,
+      "accuracy": 0.8984,
+      "macro_f1": 0.9098,
+      "weighted_f1": 0.9098,
+      "avg_latency_ms": 0.845,
+      "p95_latency_ms": 1.09,
+      "model_fps": 1183.5,
+      "raw_false_trigger_rate": 0.1525,
+      "filtered_false_trigger_rate": 0.0,
+      "confusion_matrix_png": "C:\\Users\\Admin\\Documents\\Thị Giác Máy Tính\\quyen_vuong_duong_pho\\cv_engine\\reports\\cm_upper_body_transformer.png",
+      "per_class_f1": {
+        "IDLE": 0.6863,
+        "MOVE_FORWARD": 0.9706,
+        "MOVE_BACK": 0.9394,
+        "JUMP": 0.871,
+        "PUNCH": 0.8889,
+        "KICK": 0.9231,
+        "SPECIAL_BEAM": 0.9231,
+        "BLOCK": 1.0,
+        "DUCK": 0.9855
+      }
+    }
+  ]
+}

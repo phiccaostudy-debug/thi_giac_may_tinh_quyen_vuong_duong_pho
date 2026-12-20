@@ -1,0 +1,39 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+cv_engine/.mplcache/
+
+# Raw / large datasets (regenerate with collect_data.py or synthetic_data.py)
+cv_engine/data/*.npz
+cv_engine/data/*.npy
+
+# Godot 4 editor cache & build exports
+godot_game/.godot/
+godot_game/.mono/
+godot_game/export/
+godot_game/exports/
+*.exe
+*.pck
+
+# Local bundled tools (download Godot 4.7 separately)
+tools/
+
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+*.bak
